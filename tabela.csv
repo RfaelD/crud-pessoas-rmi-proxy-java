@@ -1,0 +1,4 @@
+matricula;nome;email;senha;cargo;turma;setor
+001;Admin;admin@escola.com;123;Coordenador;;Secretaria
+002;Ana Souza;ana@escola.com;ana123;Aluno;3A;Informatica
+003;Bruno Lima;bruno@escola.com;bruno123;Professor;;Informatica

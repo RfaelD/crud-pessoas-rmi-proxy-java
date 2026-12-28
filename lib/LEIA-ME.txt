@@ -1,0 +1,1 @@
+Coloque aqui o arquivo .jar do MySQL Connector/J (só é necessário para usar o banco).
